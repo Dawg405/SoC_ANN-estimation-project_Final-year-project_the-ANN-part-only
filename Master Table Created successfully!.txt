@@ -1,0 +1,13 @@
+Master Table Created successfully!
+>> % Prepare the 8 Inputs (Voltage, Current, Temp, R0, R1, R2, C1, C2)
+% We use {:, 1:8} to grab the values and ' to flip them (transpose)
+ANN_Inputs = FinalTable{:, 1:8}'; 
+
+% Prepare the 1 Target (SoC)
+ANN_Targets = FinalTable{:, 9}';
+
+
+
+
+
+trainedSoCModel
